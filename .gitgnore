@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven build
+target/
+
+# Log files
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Giữ lại thư mục screenshots
+!screenshots/
+!screenshots/.gitkeep
